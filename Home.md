@@ -1,0 +1,3 @@
+Welcome to the Team Generator!
+
+Here we will describe how to implement our plugin in your moodle platform. If you have any question, please contact with us in ...
